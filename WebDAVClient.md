@@ -1,5 +1,3 @@
-# WebDAVClient
-
 ## About
 
 WebDAVClient is a strongly-typed, async, well documented WebDAV Client implementation in C#.
